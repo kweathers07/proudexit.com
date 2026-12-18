@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProudExit | What's your business worth?</title>
+<meta name="description" content="Get a free exit value review. For over 25 years, our advisory team has helped business owners confidentially navigate the sale of their business. Call (346) 298-2810.">
+<link rel="canonical" href="https://proudexit.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What's your business worth?">
+<meta property="og:description" content="Call (346) 298-2810 for your free, confidential exit value review.">
+<meta property="og:url" content="https://proudexit.com/">
+<meta property="og:image" content="https://proudexit.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#020b12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23020b12'/%3E%3Crect x='4' y='6' width='3' height='20' fill='%23f9c83c'/%3E%3Cpath d='M12 6h9a6.5 6.5 0 0 1 0 13h-5v7h-4zm4 4v5h4.600a2.500 2.500 0 0 0 0-5z' fill='%238dd0bc'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap">
+<style>
+/* One dark room from the TV spot, lit by its hologram. The spot's lower third (phone number between two bars) follows the visitor down the page.
+   Mint is the hologram, gold is only for what is settled: the phone number, a finished step, SOLD. The one pale object on the page is the form. */
+:root{
+  --ink:#020b12; --ink-2:#06202a; --line:#1d4a4c;
+  --mint:#8dd0bc; --glow:#4ce4c4; --gold:#f9c83c;
+  --text:#f2fbf8; --soft:#b4d0ca;
+  --paper:#e9f5f1; --paper-ink:#06222a; --paper-soft:#3c5a5d; --error:#a3200d;
+  --display:"Rajdhani","Arial Narrow","Roboto Condensed",sans-serif;
+  --body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,"Segoe UI",sans-serif;
+  --edge:clamp(1.25rem,5vw,5rem); --max:80rem;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--ink);color:var(--text);font:400 1.125rem/1.6 var(--body);overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ol,ul,dl,dd,figure,fieldset{margin:0;padding:0}
+ol,ul{list-style:none}
+a{color:inherit}
+h1,h2{font-family:var(--display);font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+h1{font-size:clamp(3.1rem,min(7.4vw,12.5vh),6.75rem)}
+h2{font-size:clamp(2.4rem,5vw,4.25rem)}
+h1 em,h2 em{font-style:normal;color:var(--glow)}
+.gold{color:var(--gold)}
+.wrap{width:100%;max-width:calc(var(--max) + 2*var(--edge));margin-inline:auto;padding-inline:var(--edge)}
+.lead{font-size:clamp(1.15rem,1.6vw,1.375rem);line-height:1.5;color:var(--soft);max-width:34em;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999rem;top:0;background:var(--gold);color:var(--ink);padding:.75rem 1rem;z-index:20}
+.skip:focus{left:0}
+
+/* header */
+.top{position:absolute;inset:0 0 auto;z-index:3}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem}
+.mark{display:flex;align-items:baseline;gap:1rem;text-decoration:none}
+.mark b{font:700 1.9rem/1 var(--display);letter-spacing:.01em}
+.mark b i{font-style:normal;color:var(--mint)}
+.mark span{color:var(--soft);font-size:1rem}
+.top .tel{font:700 1.5rem/1 var(--display);text-decoration:none;white-space:nowrap;padding:.55rem 0}
+.top .tel:hover{color:var(--gold)}
+
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:max(38rem,min(100svh,54rem));overflow:hidden}
+.stage{position:absolute;inset:0;z-index:0}
+.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% 34%}
+.stage video{opacity:0;transition:opacity .8s}
+.stage video.on{opacity:1}
+.stage::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,var(--ink))}
+.hero-copy{position:relative;z-index:1;padding-top:clamp(6.25rem,14vh,9.5rem)}
+.hero-copy .lead{margin-top:1.4rem;max-width:25em;color:var(--text)}
+
+/* the end card: the spot's last picture */
+.card{position:relative;z-index:1;background:rgba(1,7,11,.9);border-inline:10px solid var(--gold);padding:1.35rem clamp(1.25rem,3vw,2.5rem) 1.5rem;display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:3rem}
+.hero .card{margin-block:2rem 2.25rem}
+.card .say{font:700 clamp(1.15rem,2vw,1.6rem)/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.card .big{grid-column:1;display:block;font:700 clamp(2.7rem,7.6vw,6.2rem)/.95 var(--display);color:var(--gold);text-decoration:none;white-space:nowrap;margin-top:.15rem;text-shadow:0 0 28px rgba(249,200,60,.28)}
+.card .big:hover{color:#ffdc72}
+.card .alt{grid-column:2;grid-row:1/span 2;text-align:center}
+.big .d{display:inline-block;text-align:center;overflow:visible}
+.big .d.roll{color:var(--glow)}
+.big .d.hit{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.7rem 1.6rem;font:700 1.35rem/1.1 var(--display);letter-spacing:.01em;text-decoration:none;border:2px solid var(--mint);color:var(--text);background:transparent;border-radius:3px;cursor:pointer}
+.btn:hover{background:var(--mint);color:var(--ink)}
+
+/* ask for a call */
+.call{padding-block:clamp(4rem,8vw,7rem)}
+.call .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,33rem);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.call .lead{margin-top:1.25rem}
+.facts{margin-top:2.5rem;display:grid;gap:1.4rem;max-width:30rem}
+.facts li{border-left:4px solid var(--mint);padding-left:1.1rem;color:var(--soft)}
+.facts b{display:block;color:var(--text);font:700 1.5rem/1.2 var(--display)}
+.form{background:var(--paper);color:var(--paper-ink);border-radius:4px;padding:clamp(1.4rem,3vw,2.5rem);display:grid;gap:1.3rem;color-scheme:light}
+.form label,.form legend{font-weight:700;font-size:1.05rem;padding:0}
+.form small{font-weight:400;font-size:1rem;color:var(--paper-soft)}
+.form input[type=text],.form input[type=tel],.form input[type=email]{display:block;width:100%;margin-top:.35rem;min-height:3.4rem;padding:.6rem .9rem;font:400 1.2rem/1.3 var(--body);color:var(--paper-ink);background:#fff;border:2px solid #7fa39f;border-radius:3px}
+.form input:focus-visible{outline-color:#0a6d5b;outline-offset:1px}
+.form input[aria-invalid=true]{border-color:var(--error)}
+.form fieldset{border:0;min-width:0}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.45rem}
+.opts label{position:relative;font-weight:600;font-size:1.05rem}
+.opts input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:flex;align-items:center;min-height:3rem;padding:.3rem 1rem;background:#fff;border:2px solid #7fa39f;border-radius:3px}
+.opts input:checked+span{background:var(--paper-ink);border-color:var(--paper-ink);color:#fff}
+.opts input:focus-visible+span{outline:3px solid #0a6d5b;outline-offset:2px}
+.form .btn{background:var(--gold);border-color:var(--gold);color:var(--paper-ink);font-size:1.5rem;min-height:3.9rem}
+.form .btn:hover{background:#ffdc72;border-color:#ffdc72}
+.form .btn[disabled]{opacity:.6;cursor:progress}
+.form .fine{font-size:.95rem;line-height:1.5;color:var(--paper-soft)}
+.err{display:block;color:var(--error);font-weight:600;font-size:1rem;margin-top:.3rem}
+.err:empty,.note:empty{display:none}
+.note{font-weight:600;border-left:4px solid var(--error);padding-left:.9rem}
+.note.ok{border-color:#0a6d5b}
+.trap{position:absolute;left:-999rem}
+
+/* full-width scenes */
+.scene{position:relative;overflow:hidden}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}
+.scene .wrap{position:relative;min-height:clamp(34rem,56vw,50rem);display:flex;flex-direction:column;justify-content:center}
+.scene .txt{max-width:29rem;display:grid;gap:1.4rem}
+.town .txt{max-width:27rem}
+.town .wrap{justify-content:flex-start;padding-top:clamp(3rem,6vw,5.5rem)}
+.dollar .lead{color:var(--text)}
+
+/* what buyers pay for */
+.worth{padding-block:clamp(4rem,8vw,7rem)}
+.worth .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.worth figure{margin-left:calc(-1*var(--edge))}
+.worth img{width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 84%,transparent),linear-gradient(transparent,#000 16%,#000 86%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 12%,#000 84%,transparent),linear-gradient(transparent,#000 16%,#000 86%,transparent);mask-composite:intersect}
+.worth .lead{margin-top:1.2rem}
+.worth dl{margin-top:1.8rem;border-top:1px solid var(--line)}
+.worth dl div{display:grid;grid-template-columns:10.5rem 1fr;gap:.2rem 1.25rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.worth dt{font:700 1.4rem/1.2 var(--display);color:var(--mint)}
+.worth dd{color:var(--soft);font-size:1.0625rem;line-height:1.5}
+
+/* five steps */
+.steps{padding-block:clamp(4rem,8vw,7rem)}
+.steps h2{max-width:13em}
+.steps ol{position:relative;align-content:start;margin-top:2.5rem;display:grid;gap:.5rem;min-height:calc((min(100vw,var(--max) + 2*var(--edge)) - 2*var(--edge))*.56*.833)}
+.steps li{position:static;width:40%;padding:1.2rem 1.25rem;border-left:5px solid var(--line);cursor:default;transition:background .25s,border-color .25s}
+.steps h3{font:700 1.75rem/1.15 var(--display);text-transform:uppercase}
+.steps h3 span{display:inline-block;min-width:1.4em;color:var(--mint)}
+.steps li p{color:var(--soft);font-size:1.0625rem;line-height:1.5;margin-top:.15rem}
+.steps li img{position:absolute;right:0;top:0;width:56%;opacity:0;transition:opacity .45s;border-radius:3px;pointer-events:none}
+.steps li.done{border-color:var(--gold)}
+.steps li.done h3 span{color:var(--gold)}
+.steps li.on{background:var(--ink-2);border-color:var(--glow)}
+.steps li.on img{opacity:1}
+
+/* confidential */
+.quiet{text-align:center}
+.quiet>img{object-position:50% 100%}
+.quiet .wrap{justify-content:flex-start;align-items:center;gap:1.3rem;min-height:clamp(46rem,78vw,66rem);padding-top:clamp(3rem,6vw,5rem)}
+.quiet .lead{color:var(--text);max-width:38em}
+.quiet>img{top:auto;bottom:0;height:78%}
+
+/* questions */
+.ask{padding-block:clamp(4rem,8vw,7rem)}
+.ask .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(1.5rem,5vw,5rem)}
+.ask dl{border-top:1px solid var(--line)}
+.ask dl div{padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.ask dt{font:700 1.55rem/1.2 var(--display)}
+.ask dd{margin-top:.4rem;color:var(--soft);max-width:38em}
+
+/* last picture */
+.end>img{object-position:50% 20%;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 50%,transparent 84%);mask-image:linear-gradient(transparent,#000 14%,#000 50%,transparent 84%)}
+.end .wrap{justify-content:flex-end;gap:1.75rem;min-height:clamp(44rem,72vw,62rem);padding-bottom:3rem}
+.end h2{text-align:center;max-width:18em;margin-inline:auto;font-size:clamp(2rem,4vw,3.4rem);text-shadow:0 0 24px var(--ink),0 0 12px var(--ink)}
+
+footer{border-top:1px solid var(--line);padding-block:2rem 7.5rem;color:var(--soft);font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2.5rem;align-items:baseline;justify-content:space-between}
+
+/* the lower third, on screen whenever no bigger phone number is */
+.l3{position:fixed;z-index:10;left:0;right:0;bottom:max(1rem,env(safe-area-inset-bottom));pointer-events:none;transform:translateY(calc(100% + 2rem));visibility:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s .35s}
+.l3.on{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.l3 .in{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;background:rgba(1,7,11,.95);border-inline:7px solid var(--glow);padding:.6rem .6rem .6rem 1.2rem;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.l3 a.n{display:block;text-decoration:none}
+.l3 a.n span{display:block;font:600 1.05rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.03em;color:var(--soft)}
+.l3 a.n b{display:block;font:700 2.1rem/1 var(--display);white-space:nowrap;color:var(--gold)}
+.l3 .btn{min-height:3.2rem;font-size:1.25rem;white-space:nowrap}
+
+@media (max-width:60rem){
+  .hero{min-height:0;display:block}
+  .hero-copy{padding-top:5.75rem;text-align:left}
+  .hero-copy .lead{margin-top:.8rem}
+  .stage{position:relative;inset:auto;aspect-ratio:1080/860;margin-top:-1rem}
+  .stage img,.stage video{object-position:50% 40%;-webkit-mask-image:linear-gradient(transparent 2%,#000 34%);mask-image:linear-gradient(transparent 2%,#000 34%)}
+  .stage::after{height:30%}
+  .hero>.wrap:last-child{padding-inline:0}
+  .hero .card{margin-block:-4.5rem 0}
+  .card{grid-template-columns:1fr;text-align:center;row-gap:.2rem}
+  .card .alt{grid-column:1;grid-row:auto;margin-top:1rem}
+  .card .alt .btn{width:100%;max-width:26rem}
+  .mark span{display:none}
+  .call .wrap,.worth .wrap,.ask .wrap{grid-template-columns:minmax(0,1fr)}
+  .worth figure{margin-inline:calc(-1*var(--edge))}
+  .scene>img{position:relative;height:auto;aspect-ratio:5/4}
+  .scene .wrap{min-height:0;padding-block:0 3.5rem}
+  .scene .txt{max-width:36rem}
+  .dollar>img{object-position:80% 30%}
+  .town>img{object-position:92% 50%}
+  .town .wrap{padding-top:0}
+  .quiet{display:flex;flex-direction:column-reverse}
+  .quiet>img{height:auto;object-position:50% 50%}
+  .quiet .wrap{padding-block:3.5rem 0;align-items:flex-start;text-align:left}
+  .end .wrap{padding:0 0 2rem;margin-top:-2.5rem}
+  .end h2{padding-inline:var(--edge)}
+  .end>img{object-position:50% 0}
+  .steps ol{min-height:0;gap:1.75rem}
+  .steps li,.steps li.on{width:auto;padding:0 0 1.1rem;border-left:0;border-bottom:5px solid var(--gold);background:none}
+  .steps li img{position:static;width:100%;opacity:1;aspect-ratio:3/2;object-fit:cover;margin-bottom:1rem}
+  .steps li h3 span,.steps li.done h3 span{color:var(--gold)}
+}
+@media (max-width:30rem){
+  h1{font-size:clamp(2.9rem,15.4vw,4.2rem)}
+  .top .tel{font-size:1.3rem}
+  .mark b{font-size:1.65rem}
+  .hero-copy{padding-top:5rem}
+  .stage{aspect-ratio:1080/690}
+  .stage img,.stage video{object-position:50% 62%;-webkit-mask-image:linear-gradient(transparent,#000 16%);mask-image:linear-gradient(transparent,#000 16%)}
+  .hero .card{margin-top:-4rem}
+  .card{border-inline-width:7px;padding:1rem .6rem 1.25rem}
+  .card .say{font-size:min(1.15rem,4.55vw)}
+  .card .big{font-size:clamp(2.6rem,14.2vw,4rem)}
+  .worth dl div{grid-template-columns:1fr}
+  .l3{bottom:max(.6rem,env(safe-area-inset-bottom))}
+  .l3 .wrap{padding-inline:.6rem}
+  .l3 .in{gap:.6rem;padding-left:.8rem}
+  .l3 a.n span{font-size:.95rem}
+  .l3 a.n b{font-size:1.85rem}
+  .l3 .btn{padding-inline:.9rem;font-size:1.15rem}
+}
+@media (max-width:30rem) and (max-height:43rem){
+  .hero-copy{padding-top:4.25rem}
+  .hero-copy .lead{margin-top:.6rem;font-size:1.0625rem;line-height:1.4}
+  .stage{aspect-ratio:1080/640;margin-top:-1rem}
+  .stage img,.stage video{object-position:50% 46%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important}
+  .stage video{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#call">Skip to the call request form</a>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="ProudExit, confidential business exit advisory"><b>Proud<i>Exit</i></b><span>Confidential business exit advisory</span></a>
+  <a class="tel" href="tel:+13462982810">(346) 298-2810</a>
+</div></header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap hero-copy">
+    <h1 id="h-hero">What's your<br>business<br><em>worth?</em></h1>
+    <p class="lead">Find out with a free exit value review. For over 25 years, our advisory team has helped owners sell confidentially, for the most value.</p>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <picture><source media="(max-width:60rem)" srcset="img/hero-m.webp"><img src="img/hero.webp" width="1920" height="1080" alt="" fetchpriority="high"></picture>
+    <video muted loop playsinline preload="none" data-wide="img/hero.mp4" data-small="img/hero-m.mp4"></video>
+  </div>
+  <div class="wrap">
+    <div class="card" data-phone>
+      <p class="say">Call now for your free exit value review</p>
+      <a class="big" href="tel:+13462982810" aria-label="Call (346) 298-2810">(346) 298-2810</a>
+      <p class="alt"><a class="btn" href="#call">Have us call you</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="call" id="call" aria-labelledby="h-call" data-phone>
+  <div class="wrap">
+    <div>
+      <h2 id="h-call">Rather we <em>call you?</em></h2>
+      <p class="lead">Leave your details and the best time to reach you. That's all it takes to start.</p>
+      <ul class="facts">
+        <li><b>It's free.</b>The exit value review costs you nothing.</li>
+        <li><b>It's confidential.</b>You pick a time when you can talk privately.</li>
+        <li><b>You don't have to be ready to sell.</b>Wanting to know the number is reason enough.</li>
+      </ul>
+    </div>
+
+    <form class="form" id="review" method="post" novalidate data-endpoint="">
+      <div><label for="f-name">Your name</label>
+        <input type="text" id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+      <div><label for="f-phone">Best number to reach you</label>
+        <input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="e-phone"><span class="err" id="e-phone"></span></div>
+      <div><label for="f-email">Email address</label>
+        <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><span class="err" id="e-email"></span></div>
+      <div><label for="f-kind">What kind of business is it? <small>(optional)</small></label>
+        <input type="text" id="f-kind" name="business_type" autocomplete="off"></div>
+      <fieldset><legend>When can you talk privately?</legend>
+        <div class="opts">
+          <label><input type="radio" id="t-any" name="best_time" value="Any time" checked><span>Any time</span></label>
+          <label><input type="radio" id="t-am" name="best_time" value="Morning"><span>Morning</span></label>
+          <label><input type="radio" id="t-pm" name="best_time" value="Afternoon"><span>Afternoon</span></label>
+          <label><input type="radio" id="t-eve" name="best_time" value="Evening"><span>Evening</span></label>
+        </div></fieldset>
+      <p class="trap" aria-hidden="true"><label for="f-web">Leave this empty</label><input type="text" id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <button class="btn" type="submit" id="f-send">Request my free review</button>
+      <p class="note" id="f-note" role="status"></p>
+      <p class="fine">By sending this, you're asking ProudExit to call or email you about your exit value review.</p>
+    </form>
+  </div>
+</section>
+
+<section class="scene dollar" aria-labelledby="h-dollar">
+  <img src="img/dollar.webp" width="1920" height="1080" loading="lazy" alt="A glowing framed first dollar hanging on a brick wall, with a small shop engraved in the middle of the bill.">
+  <div class="wrap"><div class="txt">
+    <h2 id="h-dollar">Remember your first <span class="gold">dollar?</span></h2>
+    <p class="lead">You've spent years building your business since then. Now it may be taking more time, energy or money than you can give.</p>
+    <p class="lead">Maybe you're ready to retire, start something new, or take some of the value you've built off the table. First you need to know what it's worth.</p>
+  </div></div>
+</section>
+
+<section class="worth" aria-labelledby="h-worth">
+  <div class="wrap">
+    <figure><img src="img/offers.webp" width="1600" height="1200" loading="lazy" alt="Three buyers standing on stacks of cash. The third stack is the tallest, and that buyer glows gold."></figure>
+    <div>
+      <h2 id="h-worth">One business, three different <span class="gold">offers.</span></h2>
+      <p class="lead">What a buyer will pay depends on what they find when they look inside.</p>
+      <dl>
+        <div><dt>Earnings</dt><dd>What the business really makes in a year, once your own pay and perks are accounted for.</dd></div>
+        <div><dt>Customers</dt><dd>How often they come back, and how much rides on the biggest one.</dd></div>
+        <div><dt>Team</dt><dd>Whether the work still gets done when you're away.</dd></div>
+        <div><dt>Equipment</dt><dd>What comes with the sale, inventory included, and what shape it's in.</dd></div>
+        <div><dt>Lease</dt><dd>Whether a new owner can stay put, and for how long.</dd></div>
+        <div><dt>Records</dt><dd>Books a buyer can check without guessing.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 id="h-steps">We guide you through <em>all five steps.</em></h2>
+    <ol>
+      <li class="on"><img src="img/step-1.webp" width="1200" height="1000" loading="lazy" alt="The business opened up, roof and walls lifted, showing the stock and equipment inside.">
+        <h3><span>1</span>Valuation</h3><p>What your business is worth, and what's driving that number.</p></li>
+      <li><img src="img/step-2.webp" width="1200" height="1000" loading="lazy" alt="Five documents lined up above the business, each with a gold check mark.">
+        <h3><span>2</span>Preparation</h3><p>Getting the paperwork in order before any buyer asks for it.</p></li>
+      <li><img src="img/step-3.webp" width="1200" height="1000" loading="lazy" alt="A crowd around the business. Most are dim; a few glow gold, and one has stepped forward.">
+        <h3><span>3</span>Qualified buyers</h3><p>Telling the people who can buy from the people who are only curious.</p></li>
+      <li><img src="img/step-4.webp" width="1200" height="1000" loading="lazy" alt="The owner and the buyer shaking hands across the table.">
+        <h3><span>4</span>Negotiations</h3><p>Price, terms and timing, with someone on your side of the table.</p></li>
+      <li><img src="img/step-5.webp" width="1200" height="1000" loading="lazy" alt="A sale agreement, signed in gold.">
+        <h3><span>5</span>Closing</h3><p>Signatures, handover, and on to what you do next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="scene quiet" aria-labelledby="h-quiet">
+  <img src="img/dome.webp" width="1920" height="1080" loading="lazy" alt="A dome closed over the business while the rest of the town stays dark. The sign on the roof is blacked out.">
+  <div class="wrap">
+    <h2 id="h-quiet">Sell without the whole <em>town knowing.</em></h2>
+    <p class="lead">If word gets out early, employees worry, customers look around and competitors talk. So we handle it confidentially, starting with your first call.</p>
+  </div>
+</section>
+
+<section class="scene town" aria-labelledby="h-town">
+  <img src="img/town.webp" width="1920" height="1080" loading="lazy" alt="A town of businesses with gold SOLD signs above them. Only the one marked Your Business has no sign yet.">
+  <div class="wrap"><div class="txt">
+    <h2 id="h-town"><span class="gold">25+ years</span> helping owners sell.</h2>
+    <p class="lead">You may only sell a business once. Our advisory team has been through it with owners for over 25 years.</p>
+  </div></div>
+</section>
+
+<section class="ask" aria-labelledby="h-ask">
+  <div class="wrap">
+    <h2 id="h-ask">Before you call</h2>
+    <dl>
+      <div><dt>What is an exit value review?</dt><dd>A confidential conversation about your business: what it may be worth to a buyer, what's driving that number, and what your options are. It's free.</dd></div>
+      <div><dt>Do I have to be ready to sell?</dt><dd>No. If you're only thinking about it, knowing where you stand helps you decide whether to sell, and when.</dd></div>
+      <div><dt>Could my employees or customers find out I called?</dt><dd>The conversation is confidential. If you'd like us to call you, choose a time when you can talk privately.</dd></div>
+      <div><dt>What should I have in front of me?</dt><dd>Nothing, to begin with. If it's handy, a rough idea of yearly sales and profit, how long you've been open and how many people work for you will make the call more useful.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="scene end" aria-labelledby="h-end">
+  <img src="img/sold.webp" width="1920" height="1080" loading="lazy" alt="Your business with a gold SOLD sign on the roof and cash falling around it.">
+  <div class="wrap">
+    <h2 id="h-end">When it's time to sell, don't leave the outcome <em>to chance.</em></h2>
+    <div class="card" data-phone>
+      <p class="say">Call now for your free exit value review</p>
+      <a class="big" href="tel:+13462982810" aria-label="Call (346) 298-2810">(346) 298-2810</a>
+      <p class="alt"><a class="btn" href="#call">Have us call you</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 ProudExit. Confidential business exit advisory.</p>
+  <p><a href="tel:+13462982810">(346) 298-2810</a></p>
+</div></footer>
+
+<aside class="l3" aria-label="Call ProudExit"><div class="wrap"><div class="in">
+  <a class="n" href="tel:+13462982810"><span>Free exit value review</span><b>(346) 298-2810</b></a>
+  <a class="btn" href="#call">Get a call</a>
+</div></div></aside>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Lower third: shown whenever no bigger phone number (or the form) is on screen
+  const bar = $('.l3'), seen = new Set();
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); bar.classList.toggle('on', !seen.size); }, { threshold: 0, rootMargin: '-8% 0px -8% 0px' });
+    $$('[data-phone]').forEach(e => io.observe(e));
+  }
+
+  // Hero loop: loads after the page, never with reduced motion or data saver
+  const v = $('.stage video');
+  const play = () => { if (still || navigator.connection?.saveData) return; v.src = matchMedia('(max-width:60rem)').matches ? v.dataset.small : v.dataset.wide; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); v.play().catch(() => {}); };
+  document.readyState === 'complete' ? play() : addEventListener('load', play, { once: true });
+
+  // The ad's ending: the number that would not lock becomes the phone number, right to left
+  const num = $('.hero .big');
+  if (!still) (document.fonts?.ready || Promise.resolve()).then(() => {
+    const text = num.textContent, at = num.getBoundingClientRect(); if (at.top > innerHeight) return;
+    num.innerHTML = [...text].map(c => /\d/.test(c) ? `<span class="d">${c}</span>` : c).join('');
+    const ds = $$('.d', num); ds.forEach(d => { d.dataset.c = d.textContent; d.style.width = d.getBoundingClientRect().width + 'px'; });
+    const t0 = performance.now(), n = ds.length; let last = 0;
+    const tick = now => {
+      const t = now - t0, step = now - last > 60; if (step) last = now;
+      let open = 0; ds.forEach((d, i) => { const lock = 700 + (n - 1 - i) * 95; if (t < lock) { open++; if (step) { d.className = 'd roll'; d.textContent = t < 250 ? '?' : Math.floor(Math.random() * 10); } } else { d.textContent = d.dataset.c; d.className = t < lock + 110 ? 'd hit' : 'd'; if (t < lock + 110) open++; } });
+      if (open) requestAnimationFrame(tick); else num.textContent = text;
+    };
+    requestAnimationFrame(tick);
+  });
+
+  // Five steps: the picture follows the step you are reading or pointing at
+  const li = $$('.steps li'), pick = k => li.forEach((e, i) => { e.classList.toggle('on', i === k); e.classList.toggle('done', i < k); });
+  let held = false; li.forEach((e, i) => e.addEventListener('pointerenter', () => { held = true; pick(i); })); $('.steps ol').addEventListener('pointerleave', () => { held = false; });
+  addEventListener('scroll', () => { if (held) return; const r = $('.steps ol').getBoundingClientRect(), u = (innerHeight * .62 - r.top) / r.height; if (u > -.5 && u < 1.6) pick(Math.max(0, Math.min(4, Math.floor(u * 5)))); }, { passive: true });
+
+  // Call request
+  const f = $('#review'), note = $('#f-note'), send = $('#f-send'), PHONE = '(346) 298-2810';
+  const bad = (id, msg) => { const i = $('#f-' + id); $('#e-' + id).textContent = msg; i.setAttribute('aria-invalid', msg ? 'true' : 'false'); return msg ? i : null; };
+  const check = { name: () => bad('name', f.elements.name.value.trim() ? '' : 'Please tell us your name.'), phone: () => { const d = f.elements.phone.value.replace(/\D/g, '').replace(/^1/, ''); return bad('phone', d.length === 10 ? '' : 'Please enter a 10-digit phone number.'); }, email: () => bad('email', /^\S+@\S+\.\S+$/.test(f.elements.email.value.trim()) ? '' : 'Please enter your email address, like name@example.com.') };
+  ['name', 'phone', 'email'].forEach(k => f.elements[k].addEventListener('input', () => { if (f.elements[k].getAttribute('aria-invalid') === 'true') check[k](); }));
+  const say = (msg, ok) => { note.textContent = msg; note.classList.toggle('ok', !!ok); };
+  f.addEventListener('submit', async e => {
+    e.preventDefault(); say('');
+    const first = [check.name(), check.phone(), check.email()].find(Boolean); if (first) return first.focus();
+    const url = f.dataset.endpoint; if (!url) return say(`This form isn't connected yet, so nothing was sent. Please call ${PHONE}.`);
+    const data = new URLSearchParams(new FormData(f)); data.set('page', location.href); data.set('came_from', document.referrer);
+    const who = f.elements.name.value.trim(), tel = f.elements.phone.value.trim(), when = f.elements.best_time.value;
+    send.disabled = true; send.textContent = 'Sending…';
+    try {
+      const r = await fetch(url, { method: 'POST', body: data, headers: { Accept: 'application/json' } }); if (!r.ok) throw new Error(r.status);
+      f.reset(); say(`Thank you, ${who}. We'll call you at ${tel}${when === 'Any time' ? '' : ', in the ' + when.toLowerCase()}. If you'd rather not wait, call ${PHONE}.`, true);
+    } catch { say(`That didn't go through. Please try again, or call ${PHONE}.`); }
+    send.disabled = false; send.textContent = 'Request my free review';
+  });
+})();
+</script>
+</body>
+</html>
